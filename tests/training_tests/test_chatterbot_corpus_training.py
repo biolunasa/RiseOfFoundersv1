@@ -5,6 +5,8 @@ from chatterbot.trainers import ChatterBotCorpusTrainer
 class ChatterBotCorpusTrainingTestCase(ChatBotTestCase):
     """
     Test case for training with data from the ChatterBot Corpus.
+
+    Note: This class has a mirror tests_django/integration_tests/
     """
 
     def setUp(self):
